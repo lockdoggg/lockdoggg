@@ -1,6 +1,4 @@
-### Hi there 👋 I'm Aibek.
-
-I am an **MLOps Engineer** specializing in **Privacy-First AI Infrastructure**.
+I am specializing in **Privacy-First AI Infrastructure**.
 I turn complex enterprise logs into actionable insights using Local LLMs.
 
 🚀 **Currently building:**
@@ -13,4 +11,3 @@ I turn complex enterprise logs into actionable insights using Local LLMs.
 
 📫 **Contact me:**
 - [Telegram](https://t.me/konysbekov)
-- [LinkedIn](https://linkedin.com/in/aibekkonysbekov)
